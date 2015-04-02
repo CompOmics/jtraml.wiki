@@ -43,15 +43,16 @@ Aside from these JAXB generated classes, the reduced UML diagram highlights jTra
 
 Furthermore, the *TSVFileImportModel* and *TSVFileExportModel* declare a conversion interface for generating TraML or TSV files respectively. The *SepToTRAMLJob* and the *TRAMLToSepJob* in turn make use of these models for threaded conversion of SRM input files.
 
-![uml](http://jtraml.googlecode.com/svn/wiki/images/jtraml_0.2_uml.png)
+![uml](https://github.com/compomics/jtraml/wiki/images/jtraml_0.2_uml.png)
 
 [Go to top of page](#usage-and-examples)
 
 ----
 
-## Conversion Formats
+## Conversion Methods
 
 #### ABI csv
+
 example transition:
 ```
 # 564.9618,663.4081,10,LSTADPADASTIYAVVV.O95866.O95866-3.O95866-5.3y6,29.3
@@ -70,6 +71,7 @@ example transition:
 <br>
 
 #### Thermo csv
+
 example transition:
 ```
 # Q1,Q3,CE,Start time (min),Stop time (min),Polarity,Trigger,Reaction category,Name
@@ -89,12 +91,12 @@ example transition:
 
 #### Agilent tsv
 example transition:
+
 ```
 # Dynamic MRM
 # Compound NameISTD?Precursor IonMS1 ResProduct IonMS2 ResFragmentorCollision EnergyCell Accelerator VoltageRet Time (min)Delta Ret TimePolarity
 # CSASVLPVDVQTLNSSGPPFGK.2y16-1FALSE1130.5681Wide1642.8233Unit12539.8542.355.00Positive
 ```
-
 
   # CSASVLPVDVQTLNSSGPPFGK.2y16-1 = name
   # FALSE = ISTD (?)
@@ -109,9 +111,7 @@ example transition:
   # 5.00 = delta retention time
   # Positive = polarity
  
-
-----
-===TraML Converter Command Line===
+### TraML Converter Command Line
 The TraML Converter is the starter class in the jtraml-core library.
 So executing the following statement in the command line will launch the jTraML converter.
 
@@ -144,7 +144,6 @@ Core options:
  - rtdelta <arg>   This delta retention time (minutes) is used when appropriate (cfr. Wiki)
  - rtshift <arg>   The retention time shift (minutes) value is used to added to the present retention times. Can be positive or negative. (cfr. Wiki)
 
-
 Constant options:
  - fragmentor <arg>constant - agilent - LC/MS value '125'
  - istd <arg>      constant - agilent - internal standard - TRUE/FALSE
@@ -155,10 +154,12 @@ Constant options:
  - trigger <arg>   constant - thermo - set 1 to trigger recording of full MS/MS spectra.
 ```
 
-----
-===TraML Converter Web===
+### TraML Converter Web
 [http://iomics.ugent.be/jtraml http://iomics.ugent.be/jtraml]
 
+### TraML Converter Retention Time Conversion Scenarios
+![retention time conversion](http://github.com/compomics/jtraml/wiki/images/retention_time_conversion_110620.png)
+
 ----
-===TraML Converter Retention Time Conversion Scenarios===
-[http://jtraml.googlecode.com/svn/wiki/images/retention_time_conversion_110620.png http://jtraml.googlecode.com/svn/wiki/images/retention_time_conversion_110620.png]
+
+## Conversion Formats
