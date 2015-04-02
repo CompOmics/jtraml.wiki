@@ -68,8 +68,6 @@ example transition:
   # 3y6 = precursor charge 3+, fragment y6
   # 29.3 = centroid retention time (min)
 
-<br>
-
 #### Thermo csv
 
 example transition:
@@ -77,7 +75,6 @@ example transition:
 # Q1,Q3,CE,Start time (min),Stop time (min),Polarity,Trigger,Reaction category,Name
 # 651.8366,790.4038,25.5,18.61,28.61,1,1.00E+04,0,AAELQTGLETNR.2y7-1
 ```
- 
   # 651.8366 = precursor ion m/z (Q1)
   # 790.4038 = product ion m/z (Q3)
   # 25.5 = collision energy
@@ -87,7 +84,6 @@ example transition:
   # 1.00E+04 = trigger
   # 0 = reaction category
   # AAELQTGLETNR.2y7-1 = name
-<br>
 
 #### Agilent tsv
 example transition:
@@ -97,7 +93,6 @@ example transition:
 # Compound NameISTD?Precursor IonMS1 ResProduct IonMS2 ResFragmentorCollision EnergyCell Accelerator VoltageRet Time (min)Delta Ret TimePolarity
 # CSASVLPVDVQTLNSSGPPFGK.2y16-1FALSE1130.5681Wide1642.8233Unit12539.8542.355.00Positive
 ```
-
   # CSASVLPVDVQTLNSSGPPFGK.2y16-1 = name
   # FALSE = ISTD (?)
   # 1130.5681 = precursor ion m/z (Q1)
