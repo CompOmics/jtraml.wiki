@@ -1,7 +1,7 @@
 # Usage And Examples
 
  * [Introduction](#introduction)
- * [Traml Standard](#Traml-standard)
+ * [Traml Standard](#traml-standard)
  * [jTraML API](#jtraml-api)
  * [Conversion Methods](#conversion-methods)
 
