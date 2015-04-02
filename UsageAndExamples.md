@@ -149,11 +149,11 @@ Constant options:
 ```
 
 ### TraML Converter Web
-[http://iomics.ugent.be/jtraml http://iomics.ugent.be/jtraml]
+http://iomics.ugent.be/jtraml
 
 ### TraML Converter Retention Time Conversion Scenarios
-![retention time conversion](http://github.com/compomics/jtraml/wiki/images/retention_time_conversion_110620.png)
+![retention time conversion](https://github.com/compomics/jtraml/wiki/images/retention_time_conversion_110620.png)
+
+[Go to top of page](#usage-and-examples)
 
 ----
-
-## Conversion Formats
