@@ -1,5 +1,5 @@
-Welcome to the jTramL wiki!
+Welcome to the jTraML wiki!
 
 This wiki consists of the following pages:
-  * [[Release notes for jTramL|ReleaseNotes]]
+  * [[Release notes for jTraML|ReleaseNotes]]
   * [[Usage and examples|UsageAndExamples]]
