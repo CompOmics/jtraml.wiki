@@ -155,10 +155,8 @@ Constant options:
  - trigger <arg>   constant - thermo - set 1 to trigger recording of full MS/MS spectra.
 ```
 
-----
-===TraML Converter Web===
+### TraML Converter Web
 [http://iomics.ugent.be/jtraml http://iomics.ugent.be/jtraml]
 
-----
-===TraML Converter Retention Time Conversion Scenarios===
-[http://jtraml.googlecode.com/svn/wiki/images/retention_time_conversion_110620.png http://jtraml.googlecode.com/svn/wiki/images/retention_time_conversion_110620.png]
+### TraML Converter Retention Time Conversion Scenarios
+![retention time conversion](http://github.com/compomics/wiki/images/retention_time_conversion_110620.png)
