@@ -55,56 +55,55 @@ Furthermore, the *TSVFileImportModel* and *TSVFileExportModel* declare a convers
 
 example transition:
 ```
-# 564.9618,663.4081,10,LSTADPADASTIYAVVV.O95866.O95866-3.O95866-5.3y6,29.3
+  # 564.9618,663.4081,10,LSTADPADASTIYAVVV.O95866.O95866-3.O95866-5.3y6,29.3
 ```
- 
-  # 564.9618 = precursor ion m/z (Q1)
-  # 663.4081 = product ion m/z (Q3)
-  # 10 = ???
-  # LSTADPADASTIYAVVV = peptide sequence
-  # O95866 = protein accession (A)
-  # O95866-3 = protein accession (B)
-  # O95866-5 = protein accession (C)
-  # 3y6 = precursor charge 3+, fragment y6
-  # 29.3 = centroid retention time (min)
+  1. 564.9618 = precursor ion m/z (Q1)
+  2. 663.4081 = product ion m/z (Q3)
+  3. 10 = ???
+  4. LSTADPADASTIYAVVV = peptide sequence
+  5. O95866 = protein accession (A)
+  6. O95866-3 = protein accession (B)
+  7. O95866-5 = protein accession (C)
+  8. 3y6 = precursor charge 3+, fragment y6
+  9. 29.3 = centroid retention time (min)
 
 #### Thermo csv
 
 example transition:
 ```
-# Q1,Q3,CE,Start time (min),Stop time (min),Polarity,Trigger,Reaction category,Name
-# 651.8366,790.4038,25.5,18.61,28.61,1,1.00E+04,0,AAELQTGLETNR.2y7-1
+  # Q1,Q3,CE,Start time (min),Stop time (min),Polarity,Trigger,Reaction category,Name
+  # 651.8366,790.4038,25.5,18.61,28.61,1,1.00E+04,0,AAELQTGLETNR.2y7-1
 ```
-  # 651.8366 = precursor ion m/z (Q1)
-  # 790.4038 = product ion m/z (Q3)
-  # 25.5 = collision energy
-  # 18.61 = start time (min)
-  # 28.61 = stop time (min)
-  # 1 = polarity
-  # 1.00E+04 = trigger
-  # 0 = reaction category
-  # AAELQTGLETNR.2y7-1 = name
+  1. 651.8366 = precursor ion m/z (Q1)
+  2. 790.4038 = product ion m/z (Q3)
+  3. 25.5 = collision energy
+  4. 18.61 = start time (min)
+  5. 28.61 = stop time (min)
+  6. 1 = polarity
+  7. 1.00E+04 = trigger
+  8. 0 = reaction category
+  9. AAELQTGLETNR.2y7-1 = name
 
 #### Agilent tsv
 example transition:
 
 ```
-# Dynamic MRM
-# Compound NameISTD?Precursor IonMS1 ResProduct IonMS2 ResFragmentorCollision EnergyCell Accelerator VoltageRet Time (min)Delta Ret TimePolarity
-# CSASVLPVDVQTLNSSGPPFGK.2y16-1FALSE1130.5681Wide1642.8233Unit12539.8542.355.00Positive
+  # Dynamic MRM
+  # Compound NameISTD?Precursor IonMS1 ResProduct IonMS2 ResFragmentorCollision EnergyCell Accelerator    VoltageRet Time (min)Delta Ret TimePolarity
+  # CSASVLPVDVQTLNSSGPPFGK.2y16-1FALSE1130.5681Wide1642.8233Unit12539.8542.355.00Positive
 ```
-  # CSASVLPVDVQTLNSSGPPFGK.2y16-1 = name
-  # FALSE = ISTD (?)
-  # 1130.5681 = precursor ion m/z (Q1)
-  # Wide = MS1 resolution
-  # 1642.8233 = product ion m/z (Q3)
-  # Unit = MS2 resolution
-  # 125 = fragmentor
-  # 39.8 = collision energy
-  # 5 = cell accelerator voltage
-  # 42.35 = centroid retention time
-  # 5.00 = delta retention time
-  # Positive = polarity
+  1. CSASVLPVDVQTLNSSGPPFGK.2y16-1 = name
+  2. FALSE = ISTD (?)
+  3. 1130.5681 = precursor ion m/z (Q1)
+  4. Wide = MS1 resolution
+  5. 1642.8233 = product ion m/z (Q3)
+  6. Unit = MS2 resolution
+  7. 125 = fragmentor
+  8. 39.8 = collision energy
+  9. 5 = cell accelerator voltage
+  10. 42.35 = centroid retention time
+  11. 5.00 = delta retention time
+  12. Positive = polarity
  
 ### TraML Converter Command Line
 The TraML Converter is the starter class in the jtraml-core library.
