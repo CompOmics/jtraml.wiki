@@ -1,9 +1,9 @@
 # Usage And Examples
 
  * [Introduction](#introduction)
- * [Traml standard](#Traml-standard)
+ * [Traml Standard](#Traml-standard)
  * [jTraML API](#jtraml-api)
- * [Conversion methods](#conversion-methods)
+ * [Conversion Methods](#conversion-methods)
 
 ----
 
@@ -21,7 +21,7 @@ TraML files can also be converted online at http://iomics.ugent.be/jtraml.
 
 ----
 
-## Description of the traml standard
+## Traml Standard
 
 TraML is a new standardized format for encoding transition lists and associated metadata developed by the [Proteomics Standards Initiative](http://www.psidev.info/).
 
