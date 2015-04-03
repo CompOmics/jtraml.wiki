@@ -3,6 +3,7 @@
  * [Traml Standard](#traml-standard)
  * [jTraML API](#jtraml-api)
  * [Conversion Methods](#conversion-methods)
+ * [Using jTraML as a Maven dependency](#using-jtraml-as-a-maven-dependency)
 
 ----
 
@@ -143,7 +144,7 @@ http://iomics.ugent.be/jtraml
 
 ----
 
-## Using MascotDatfile as a Maven dependecy
+## Using jTraML as a Maven dependency
 MascotDatfile is hosted at our public maven repository.
 Add the following code into your `pom.xml` file:
 
