@@ -40,9 +40,11 @@ Furthermore, the *TSVFileImportModel* and *TSVFileExportModel* declare a convers
 #### ABI csv
 
 example transition:
+
 ```
   # 564.9618,663.4081,10,LSTADPADASTIYAVVV.O95866.O95866-3.O95866-5.3y6,29.3
 ```
+
   1. 564.9618 = precursor ion m/z (Q1)
   2. 663.4081 = product ion m/z (Q3)
   3. 10 = ???
@@ -56,10 +58,12 @@ example transition:
 #### Thermo csv
 
 example transition:
+
 ```
   # Q1,Q3,CE,Start time (min),Stop time (min),Polarity,Trigger,Reaction category,Name
   # 651.8366,790.4038,25.5,18.61,28.61,1,1.00E+04,0,AAELQTGLETNR.2y7-1
 ```
+
   1. 651.8366 = precursor ion m/z (Q1)
   2. 790.4038 = product ion m/z (Q3)
   3. 25.5 = collision energy
@@ -78,6 +82,7 @@ example transition:
   # Compound NameISTD?Precursor IonMS1 ResProduct IonMS2 ResFragmentorCollision EnergyCell Accelerator    VoltageRet Time (min)Delta Ret TimePolarity
   # CSASVLPVDVQTLNSSGPPFGK.2y16-1FALSE1130.5681Wide1642.8233Unit12539.8542.355.00Positive
 ```
+
   1. CSASVLPVDVQTLNSSGPPFGK.2y16-1 = name
   2. FALSE = ISTD (?)
   3. 1130.5681 = precursor ion m/z (Q1)
@@ -149,6 +154,7 @@ MascotDatfile is hosted at our public maven repository.
 Add the following code into your `pom.xml` file:
 
 **Repository**
+
 ```
     <repositories>
     <!-- Compomics Genesis Maven 2 repository -->
@@ -162,6 +168,7 @@ Add the following code into your `pom.xml` file:
 ```
 
 **Dependency**
+
 ```
     <dependencies>
         <dependency>
